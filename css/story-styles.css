@@ -1,0 +1,389 @@
+/* ====================================
+   БИОГРАФИИ — ЖЕНЩИНЫ ПОБЕДЫ
+==================================== */
+
+/* Общая карточка */
+
+#story {
+  max-width: 520px;
+  text-align: left;
+}
+
+#story .hero-card {
+  padding: 0;
+  background: #fff1e0;
+  border: 1px solid #e5c4a3;
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 18px 45px rgba(56, 21, 18, 0.16);
+}
+
+/* Красная верхняя часть */
+
+#story .story-cover {
+  position: relative;
+  padding: 22px 20px 30px;
+
+  background:
+    radial-gradient(
+      circle at 85% 20%,
+      #d53c40 0%,
+      transparent 45%
+    ),
+    linear-gradient(
+      135deg,
+      #67101e 0%,
+      #ac1a2c 65%,
+      #c42635 100%
+    );
+
+  border-bottom: 5px solid #d4a017;
+}
+
+#story .story-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+#story #backButton {
+  margin: 0;
+  padding: 0;
+  color: #fff4e3;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+#story .story-archive-label {
+  color: #ffd782;
+  font-size: 10px;
+  font-weight: bold;
+  letter-spacing: 1.4px;
+}
+
+/* Историческая фотография */
+
+#story .photo-placeholder {
+  width: 100%;
+  max-width: 410px;
+  height: 310px;
+  margin: 24px auto 20px;
+
+  background: #2c2227;
+  border: 3px solid #e3b45a;
+  border-radius: 16px;
+  overflow: hidden;
+
+  box-shadow:
+    0 0 20px rgba(246, 188, 79, 0.20),
+    0 10px 25px rgba(0, 0, 0, 0.22);
+}
+
+#story .photo-placeholder img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+#story .photo-placeholder span {
+  color: #ffe1b5;
+  text-align: center;
+}
+
+/* Имя и специальность */
+
+#story .story-eyebrow {
+  color: #ffd782;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 1.6px;
+  margin: 0 0 10px;
+}
+
+#story #heroName {
+  margin: 0 0 16px;
+  color: #fff7eb;
+  font-family: Georgia, serif;
+  font-size: clamp(25px, 6vw, 33px);
+  line-height: 1.25;
+  overflow-wrap: break-word;
+}
+
+#story #heroRole {
+  display: inline-block;
+  margin: 0;
+  padding: 8px 14px;
+
+  background: #f3ce82;
+  color: #57201b;
+
+  border-radius: 30px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+/* Светлая часть */
+
+#story .story-content {
+  padding: 24px 20px 28px;
+  background: #fff1e0;
+}
+
+/* Даты */
+
+#story .hero-dates {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 0 0 16px;
+}
+
+#story .hero-dates > div {
+  background: #fffaf2;
+  border: 1px solid #e7cbb0;
+  border-radius: 12px;
+  padding: 14px;
+}
+
+#story .hero-dates span,
+#story .birthplace span {
+  color: #856b56;
+  font-size: 12px;
+}
+
+#story .hero-dates strong {
+  display: block;
+  margin-top: 6px;
+  color: #27364b;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+/* Место рождения */
+
+#story .birthplace {
+  margin: 0 0 22px;
+  padding: 14px;
+  background: #fffaf2;
+  border: 1px solid #e7cbb0;
+  border-radius: 12px;
+}
+
+#story #heroBirthPlace {
+  margin: 6px 0 0;
+  color: #27364b;
+  font-size: 14px;
+}
+
+/* Краткая биография */
+
+#story .story-introduction {
+  margin: 22px 0;
+}
+
+#story .story-introduction h3 {
+  color: #a7192d;
+  font-family: Georgia, serif;
+  font-size: 22px;
+  margin: 0 0 12px;
+}
+
+#story #heroSummary {
+  margin: 0;
+  color: #27364b;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* Подвиг */
+
+#story .feat-section {
+  margin: 22px 0;
+  padding: 20px;
+
+  background: #fff9f0;
+  border: 1px solid #e8caaa;
+  border-left: 5px solid #b71c2c;
+  border-radius: 12px;
+}
+
+#story .feat-section h3 {
+  color: #a7192d;
+  font-family: Georgia, serif;
+  font-size: 21px;
+  margin: 0 0 12px;
+}
+
+#story #heroFeat {
+  color: #27364b;
+  font-size: 14px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+/* Награды */
+
+#story .awards-section {
+  margin: 22px 0;
+  padding-top: 22px;
+  border-top: 1px solid #e5c4a3;
+}
+
+#story .awards-section h3 {
+  color: #27364b;
+  font-family: Georgia, serif;
+  font-size: 21px;
+  margin: 0 0 14px;
+}
+
+#story #heroAwards {
+  display: grid;
+  gap: 10px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+#story #heroAwards li {
+  position: relative;
+  padding: 13px 14px 13px 37px;
+
+  background: #fffaf2;
+  border: 1px solid #e8caaa;
+  border-radius: 12px;
+
+  color: #27364b;
+  font-size: 14px;
+}
+
+#story #heroAwards li::before {
+  content: "★";
+  position: absolute;
+  left: 13px;
+  top: 13px;
+  color: #d4a017;
+}
+
+/* Подробности и интересный факт */
+
+#story #heroDetails:not([hidden]) {
+  padding: 17px;
+  background: #fffaf2;
+  border-left: 4px solid #b71c2c;
+  border-radius: 0 12px 12px 0;
+  color: #27364b;
+  line-height: 1.8;
+}
+
+#story .fact-section {
+  padding: 18px;
+  background: #fff8eb;
+  border: 1px solid #dfbe82;
+  border-radius: 12px;
+}
+
+#story .fact-section h3 {
+  color: #a7192d;
+  font-family: Georgia, serif;
+  font-size: 19px;
+}
+
+#story #heroFact {
+  color: #27364b;
+}
+
+/* Кнопка подробной истории */
+
+#story #moreButton {
+  width: 100%;
+  margin-top: 16px;
+  padding: 16px;
+
+  background: #b71c2c;
+  border: none;
+  border-radius: 12px;
+
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+
+  box-shadow: 0 5px 15px rgba(183, 28, 44, 0.2);
+}
+
+#story #moreButton:hover {
+  background: #921524;
+}
+
+/* Исторические источники */
+
+#story .story-sources {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+
+  margin-top: 24px;
+  padding-top: 20px;
+  border-top: 1px solid #e5c4a3;
+}
+
+#story .story-sources a {
+  color: #a7192d;
+  font-size: 13px;
+  font-weight: bold;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* Следующая героиня */
+
+#story #nextButton {
+  display: block;
+  width: 100%;
+  margin-top: 18px;
+
+  background: #b71c2c;
+  box-shadow: 0 6px 16px rgba(183, 28, 44, 0.2);
+}
+
+/* Скрытые элементы */
+
+#story[hidden],
+#story [hidden] {
+  display: none !important;
+}
+
+/* Небольшие телефоны */
+
+@media (max-width: 380px) {
+  #story .story-cover {
+    padding: 18px 14px 24px;
+  }
+
+  #story .story-content {
+    padding: 18px 14px 24px;
+  }
+
+  #story .photo-placeholder {
+    height: 260px;
+  }
+
+  #story .hero-dates {
+    gap: 8px;
+  }
+
+  #story .hero-dates > div {
+    padding: 10px;
+  }
+
+  #story #heroName {
+    font-size: 25px;
+  }
+}
+
+#story [hidden] {
+    display: none !important;
+}

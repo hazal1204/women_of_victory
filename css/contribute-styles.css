@@ -1,0 +1,64 @@
+/* Страница «Предложить историю» — не меняет стили существующих экранов. */
+#contribute {
+  width: 100%; max-width: 550px; text-align: left;
+  background: #fff1e0; border-radius: 24px; overflow: hidden;
+  box-shadow: 0 18px 45px rgba(56,21,18,.17);
+}
+#contribute[hidden], #contribute .contribute-success[hidden] {display:none!important;}
+#contribute .contribute-header {position:relative; overflow:hidden; padding:25px 28px 38px;
+  background:linear-gradient(125deg,#6d0e20,#ab1a30 65%,#c32835); color:#fff6e8;
+  border-bottom:5px solid #dc9f36;}
+#contribute .contribute-header::after {content:""; position:absolute; right:-40px; bottom:-34px;
+  width:210px; height:118px; border:2px solid rgba(255,216,142,.16); border-radius:50%; transform:rotate(-19deg); pointer-events:none;}
+#contribute #contributeBackButton {color:#fff7ea; font-weight:700; font-size:15px; margin:0 0 27px; padding:0;}
+#contribute .contribute-eyebrow {font-size:11px; font-weight:700; letter-spacing:1.7px; color:#ffdb90; margin:0 0 12px;}
+#contribute .contribute-symbol {color:#ffd47a; font-size:30px; margin-bottom:4px;}
+#contribute .contribute-header h2 {font-family:Georgia,serif; font-size:clamp(29px,6.8vw,37px); line-height:1.18; margin:0 0 12px; color:#fff7e8;}
+#contribute .contribute-header p:last-child {margin:0; max-width:390px; color:#ffe4d4; line-height:1.5; font-size:15px;}
+#contribute .contribute-body {padding:25px 24px 30px;}
+#contribute .contribute-moderation {display:flex; align-items:flex-start; gap:13px; border:1px solid #e1c39c;
+  background:#fffaf0; color:#5a4039; border-radius:14px; padding:15px 14px; margin-bottom:26px;}
+#contribute .contribute-moderation>span {color:#b21d32; font-size:26px; line-height:1;}
+#contribute .contribute-moderation p {margin:0; font-size:13px; line-height:1.55;}
+#contribute fieldset {border:none; padding:0; margin:0 0 25px; min-width:0;}
+#contribute legend {font-family:Georgia,serif; font-weight:bold; font-size:20px; color:#7b1727; width:100%;
+  border-bottom:1px solid #dfc4a5; padding:0 0 12px; margin-bottom:18px;}
+#contribute label {display:block; font-size:13px; font-weight:bold; color:#28364c; margin:0 0 7px;}
+#contribute label span[aria-hidden] {color:#b71c2c;}
+#contribute .contribute-optional {color:#8f8070; font-size:12px; font-weight:normal;}
+#contribute input,#contribute textarea {display:block; font-family:Arial,sans-serif; width:100%;
+  min-width:0; padding:13px 14px; margin:0 0 18px; font-size:15px; line-height:1.5;
+  background:#fffaf3; border:1px solid #e0c3a0; color:#293347; border-radius:11px;}
+#contribute textarea {resize:vertical; min-height:100px;}
+#contribute input:focus-visible,#contribute textarea:focus-visible {outline:2px solid #ad2036; outline-offset:2px;}
+#contribute .contribute-year-row {display:grid; grid-template-columns:1fr 1fr; gap:12px;}
+#contribute .contribute-hint {margin:-10px 0 18px; color:#776454; font-size:11px; line-height:1.5;}
+#contribute .contribute-captcha-wrap {margin:11px 0 23px; min-height:66px;}
+#contribute #contributeCaptchaHelp {margin:8px 0;}
+#contribute .contribute-privacy {font-size:12px; color:#6b594e; line-height:1.6; margin:0 0 20px;}
+#contribute .contribute-submit {width:100%; cursor:pointer; border:0; border-radius:12px; padding:16px 12px;
+  color:#fff; font-size:15px; font-weight:700; background:linear-gradient(120deg,#a7192d,#c12a39);
+  box-shadow:0 6px 15px rgba(151,20,35,.19);}
+#contribute .contribute-submit:hover:not(:disabled) {filter:brightness(1.05);}
+#contribute .contribute-submit:disabled {opacity:.52; cursor:not-allowed;}
+#contribute .contribute-status {margin:12px 0 0; color:#a21a2b; font-size:13px; line-height:1.5;}
+#contribute .contribute-success {padding:16px 9px 26px; text-align:center;}
+#contribute .contribute-success-icon {color:#c4943e; font-size:52px;}
+#contribute .contribute-success h3 {font-family:Georgia,serif; color:#871e2c; font-size:25px; margin:10px 0;}
+#contribute .contribute-success p {line-height:1.7; font-size:15px; color:#53453d;}
+#contribute .contribute-secondary {width:100%; background:transparent; border:1.5px solid #b78742;
+  border-radius:12px; padding:14px; color:#8e2733; font-weight:700; cursor:pointer; margin-top:12px;}
+#contribute .contribute-footer {text-align:center; color:#967450; font-size:10px; font-weight:700;
+  letter-spacing:1.4px; margin:25px 0 0;}
+.victory-suggest-button {width:100%; border:none; background:transparent; color:#7b182b; font-size:14px;
+  padding:14px 10px; margin-top:10px; cursor:pointer; font-weight:700;}
+.victory-suggest-button span {color:#c48c3f; margin-right:7px; font-size:18px;}
+.victory-suggest-button:hover {text-decoration:underline;}
+#catalog .catalog-suggest-button {display:block; margin:24px auto 0; width:100%; border:1.5px solid #b78d4b;
+  border-radius:13px; padding:14px 10px; background:#fff9ec; color:#8d2134; cursor:pointer; font-size:14px; font-weight:700;}
+@media (max-width:420px) {
+ #contribute .contribute-header {padding:23px 20px 30px;}
+ #contribute .contribute-body {padding:22px 17px 25px;}
+ #contribute .contribute-year-row {gap:8px;}
+ #contribute .contribute-year-row input {font-size:13px; padding:13px 10px;}
+}

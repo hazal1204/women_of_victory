@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+  <title>Панель администратора — Женщины Победы</title>
+
+  <link rel="stylesheet" href="css/admin.css">
+</head>
+
+<body>
+  <main class="admin-container">
+
+    <header class="admin-header">
+      <a href="index.html" class="back-link">
+        ← На главную
+      </a>
+
+      <h1>Женщины Победы</h1>
+      <p>Панель управления историческим архивом</p>
+    </header>
+
+    <!-- Экран входа -->
+    <section id="adminLogin" class="admin-card">
+      <h2>Вход администратора</h2>
+
+      <p>
+        Для доступа к заявкам необходимо
+        войти в учётную запись.
+      </p>
+
+      <form id="adminLoginForm">
+        <label for="adminEmail">
+          Электронная почта
+        </label>
+
+        <input
+          id="adminEmail"
+          type="email"
+          autocomplete="username"
+          required
+        >
+
+        <label for="adminPassword">
+          Пароль
+        </label>
+
+        <input
+          id="adminPassword"
+          type="password"
+          autocomplete="current-password"
+          required
+        >
+
+        <button type="submit" id="adminLoginButton">
+          Войти
+        </button>
+      </form>
+    </section>
+
+    <!-- Панель модерации -->
+    <section id="adminDashboard"
+             class="admin-card"
+             hidden>
+
+      <div class="admin-toolbar">
+        <h2>Заявки на проверку</h2>
+
+        <div class="admin-actions">
+          <button id="adminRefresh" type="button">
+            Обновить
+          </button>
+
+          <button id="adminLogout" type="button">
+            Выйти
+          </button>
+        </div>
+      </div>
+
+      <div id="adminSubmissions"></div>
+    </section>
+
+    <!-- Сообщения об ошибках и результатах -->
+    <p id="adminStatus"
+       role="status"
+       aria-live="polite"></p>
+
+  </main>
+
+  <script defer src="js/config.js"></script>
+
+  <script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
+
+  <script defer src="js/admin.js"></script>
+</body>
+</html>

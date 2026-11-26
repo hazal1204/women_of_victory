@@ -1,0 +1,296 @@
+
+/* ==================================
+   ФИНАЛЬНЫЙ ЭКРАН — ЖЕНЩИНЫ ПОБЕДЫ
+================================== */
+
+#completed {
+    width: 100%;
+    max-width: 520px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+#completed[hidden] {
+    display: none !important;
+}
+
+/* Основная карточка */
+
+#completed .completed-card {
+    overflow: hidden;
+    border-radius: 24px;
+    background: #fff1df;
+    border: 1px solid #dfc19a;
+    box-shadow: 0 18px 45px rgba(72, 20, 25, 0.18);
+}
+
+/* Красная верхняя часть */
+
+#completed .completed-header {
+    position: relative;
+    overflow: hidden;
+    padding: 36px 22px 38px;
+
+    background:
+        radial-gradient(
+            circle at 50% 25%,
+            rgba(255, 205, 104, 0.2),
+            transparent 52%
+        ),
+        linear-gradient(
+            145deg,
+            #590b1d 0%,
+            #941426 52%,
+            #bf2833 100%
+        );
+
+    border-bottom: 5px solid #d9a841;
+}
+
+#completed .completed-header::before {
+    content: "";
+    position: absolute;
+    width: 260px;
+    height: 260px;
+    border: 1px solid rgba(255, 214, 142, 0.14);
+    border-radius: 50%;
+    top: 60px;
+    left: 50%;
+    transform: translateX(-50%);
+    pointer-events: none;
+}
+
+#completed .completed-header > * {
+    position: relative;
+    z-index: 1;
+}
+
+#completed .completed-eyebrow {
+    margin: 0 0 30px;
+    color: #f4c978;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.7px;
+}
+
+/* Золотая звезда */
+
+#completed .completed-emblem {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 104px;
+    height: 104px;
+    margin: 0 auto 23px;
+
+    background:
+        radial-gradient(
+            circle,
+            #fbe2a4 0%,
+            #e4b64f 52%,
+            #ab7420 100%
+        );
+
+    border: 3px solid #ffe5a3;
+    border-radius: 50%;
+
+    box-shadow:
+        0 0 0 8px rgba(244, 192, 91, 0.12),
+        0 0 34px rgba(255, 203, 103, 0.35);
+}
+
+#completed .completed-emblem span {
+    color: #8d1825;
+    font-size: 62px;
+    line-height: 1;
+}
+
+#completed .completed-subtitle {
+    color: #f7cd7f;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin: 0 0 13px;
+}
+
+#completed .completed-header h2 {
+    margin: 0 auto 17px;
+    max-width: 420px;
+
+    color: #fff8ed;
+    font-family: Georgia, serif;
+    font-size: clamp(27px, 6.5vw, 38px);
+    font-weight: bold;
+    line-height: 1.2;
+    text-shadow: 0 3px 12px rgba(0, 0, 0, 0.14);
+}
+
+#completed .completed-intro {
+    max-width: 350px;
+    margin: 0 auto;
+    color: #f8e0d0;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* Светлая нижняя часть */
+
+#completed .completed-content {
+    padding: 31px 23px 27px;
+    background: #fff1df;
+}
+
+#completed .completed-counter {
+    padding: 16px 12px 22px;
+}
+
+#completed #completedHeroCount {
+    display: block;
+    color: #af1c2e;
+    font-family: Georgia, serif;
+    font-size: 70px;
+    font-weight: bold;
+    line-height: 1;
+}
+
+#completed .completed-counter p {
+    max-width: 260px;
+    margin: 13px auto 0;
+    color: #59463d;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+/* Золотой разделитель */
+
+#completed .completed-divider {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    color: #c4943e;
+    margin: 10px 0 25px;
+}
+
+#completed .completed-divider::before,
+#completed .completed-divider::after {
+    content: "";
+    height: 1px;
+    background: #dfc39d;
+    flex: 1;
+}
+
+#completed .completed-divider span {
+    font-size: 22px;
+}
+
+/* Цитата */
+
+#completed .completed-quote {
+    margin: 0 auto 17px;
+    padding: 0;
+
+    color: #982333;
+    font-family: Georgia, serif;
+    font-size: 19px;
+    font-style: italic;
+    font-weight: bold;
+    line-height: 1.6;
+
+    background: none;
+    border: none;
+}
+
+#completed .completed-message {
+    max-width: 320px;
+    margin: 0 auto 27px;
+    color: #746052;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* Кнопки */
+
+#completed .completed-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+#completed #restartButton {
+    display: block;
+    width: 100%;
+    margin: 0;
+    padding: 17px 12px;
+
+    background: linear-gradient(
+        120deg,
+        #a7192d,
+        #c42c38
+    );
+
+    color: #ffffff;
+    border: none;
+    border-radius: 12px;
+    font-size: 15px;
+    font-weight: bold;
+
+    box-shadow: 0 5px 16px rgba(166, 25, 45, 0.22);
+    cursor: pointer;
+}
+
+#completed .completed-secondary-button {
+    display: block;
+    width: 100%;
+    padding: 16px 12px;
+
+    background: transparent;
+    color: #982333;
+
+    border: 1.5px solid #c79b52;
+    border-radius: 12px;
+
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#completed #restartButton:hover {
+    filter: brightness(1.08);
+}
+
+#completed .completed-secondary-button:hover {
+    background: #f8e6cd;
+}
+
+#completed .completed-footer {
+    margin: 27px 0 0;
+    color: #a27e50;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+/* Адаптация под телефоны */
+
+@media (max-width: 380px) {
+    #completed .completed-header {
+        padding: 28px 15px 32px;
+    }
+
+    #completed .completed-content {
+        padding: 24px 16px;
+    }
+
+    #completed .completed-header h2 {
+        font-size: 27px;
+    }
+
+    #completed #completedHeroCount {
+        font-size: 60px;
+    }
+
+    #completed .completed-quote {
+        font-size: 17px;
+    }
+}

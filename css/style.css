@@ -729,3 +729,324 @@ body {
   outline-offset: 2px;
 }
 
+
+/* ===================================
+   НОВЫЙ ДИЗАЙН: ЖЕНЩИНЫ ПОБЕДЫ
+   Главный экран
+=================================== */
+
+:root {
+  --victory-red: #b71c2c;
+  --victory-gold: #d4a017;
+  --victory-dark: #0f2b4c;
+  --victory-cream: #fff1e0;
+  --victory-neon: #46c4ff;
+}
+
+/* Внешняя оболочка */
+
+#welcome {
+  max-width: 460px;
+  background: var(--victory-cream);
+  border-radius: 22px;
+  overflow: hidden;
+  text-align: left;
+  box-shadow:
+    0 20px 55px rgba(44, 20, 29, 0.18);
+}
+
+/* Плакатная верхняя часть */
+
+.victory-banner {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  min-height: 410px;
+  padding: 22px;
+  color: white;
+
+  background:
+    radial-gradient(
+      circle at 75% 22%,
+      rgba(255, 95, 80, 0.45),
+      transparent 40%
+    ),
+    linear-gradient(
+      135deg,
+      #261b28 0%,
+      #751426 48%,
+      #b71c2c 100%
+    );
+}
+
+/* Геометрические лучи */
+
+.victory-banner::before {
+  content: "";
+  position: absolute;
+  inset: -35%;
+  z-index: -1;
+  background: repeating-conic-gradient(
+    from -12deg at 60% 38%,
+    rgba(255, 209, 117, 0.11) 0deg 5deg,
+    transparent 5deg 23deg
+  );
+}
+
+/* Золотая полоса */
+
+.victory-banner::after {
+  content: "";
+  position: absolute;
+  left: -15%;
+  right: -15%;
+  bottom: 0;
+  height: 8px;
+  background: var(--victory-gold);
+  transform: rotate(-3deg);
+}
+
+/* Верхняя подпись */
+
+.victory-banner-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  position: relative;
+  z-index: 3;
+
+  font-size: 10px;
+  font-weight: bold;
+  letter-spacing: 1.6px;
+  color: #ffe2ad;
+}
+
+/* Историческая фотография */
+
+.victory-portrait {
+  position: absolute;
+  top: 62px;
+  right: 7%;
+  width: 43%;
+  height: 225px;
+  z-index: 1;
+
+  border: 3px solid #e7b452;
+  border-radius: 8px;
+  overflow: hidden;
+  transform: rotate(5deg);
+
+  background: #291b27;
+
+  box-shadow:
+    0 0 22px rgba(255, 187, 69, 0.35),
+    0 12px 28px rgba(0, 0, 0, 0.35);
+}
+
+.victory-portrait img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* Заголовок */
+
+.victory-banner-title {
+  position: relative;
+  z-index: 2;
+  margin-top: 215px;
+}
+
+.victory-label {
+  color: #ffe19d;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+#welcome h1 {
+  margin: 12px 0 14px;
+  color: white;
+
+  font-family: "Arial Black", Impact, Arial, sans-serif;
+  font-size: clamp(40px, 10vw, 58px);
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: -1.5px;
+
+  text-transform: uppercase;
+  text-shadow: 3px 4px 0 rgba(36, 14, 20, 0.55);
+}
+
+#welcome h1 span {
+  color: #ffdc83;
+}
+
+.victory-banner-title p {
+  display: inline-block;
+  margin: 8px 0 12px;
+  padding: 8px 12px;
+
+  background: #ffead2;
+  color: #971e2f;
+
+  font-size: 14px;
+  font-weight: bold;
+  transform: rotate(-2deg);
+}
+
+/* Декоративная звезда */
+
+.victory-banner-star {
+  position: absolute;
+  top: 160px;
+  left: 8%;
+  z-index: 1;
+
+  color: #f2bd4c;
+  font-size: 75px;
+  line-height: 1;
+
+  text-shadow:
+    0 0 12px rgba(255, 202, 75, 0.65),
+    0 0 32px rgba(255, 202, 75, 0.35);
+}
+
+/* Нижняя светлая часть */
+
+.victory-welcome-body {
+  padding: 28px 24px;
+}
+
+.victory-intro {
+  color: #27364b;
+  font-size: 15px;
+  line-height: 1.75;
+  margin: 0 0 24px;
+}
+
+/* Главная кнопка */
+
+#welcome .main-button {
+  display: block;
+  width: 100%;
+  padding: 17px 20px;
+
+  background: #b71c2c;
+  color: #ffffff;
+
+  border: none;
+  border-radius: 12px;
+
+  font-size: 16px;
+  font-weight: bold;
+
+  box-shadow:
+    0 6px 18px rgba(183, 28, 44, 0.25);
+}
+
+#welcome .main-button:hover {
+  background: #951624;
+  box-shadow:
+    0 0 20px rgba(183, 28, 44, 0.25);
+}
+
+/* Кнопка каталога */
+
+#welcome .browse-button {
+  display: block;
+  width: 100%;
+  margin-top: 12px;
+  padding: 16px 20px;
+
+  background: transparent;
+  color: #0f2b4c;
+
+  border: 2px solid #0f2b4c;
+  border-radius: 12px;
+
+  font-size: 16px;
+  font-weight: bold;
+}
+
+#welcome .browse-button:hover {
+  background: #e0edfa;
+  border-color: #1681c1;
+  box-shadow:
+    0 0 12px rgba(70, 196, 255, 0.25);
+}
+
+/* Счётчики */
+
+.victory-stats {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.victory-stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+
+  padding: 16px 10px;
+  background: #fff9ee;
+
+  border: 1px solid #e3c792;
+  border-radius: 12px;
+
+  text-align: center;
+}
+
+.victory-stat strong {
+  color: #a41c2d;
+  font-size: 29px;
+  line-height: 1.1;
+}
+
+.victory-stat span {
+  color: #57483d;
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+/* Нижняя подпись */
+
+.victory-signoff {
+  margin: 24px 0 0;
+  color: #8c624b;
+
+  font-size: 10px;
+  font-weight: bold;
+  letter-spacing: 1.8px;
+  text-align: center;
+}
+
+/* Адаптация для телефона */
+
+@media (max-width: 380px) {
+  .victory-banner {
+    padding: 18px;
+  }
+
+  .victory-portrait {
+    right: 5%;
+    width: 42%;
+    height: 195px;
+  }
+
+  #welcome h1 {
+    font-size: 38px;
+  }
+
+  .victory-welcome-body {
+    padding: 22px 16px;
+  }
+
+  .victory-stat strong {
+    font-size: 24px;
+  }
+}

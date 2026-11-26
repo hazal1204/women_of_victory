@@ -7,171 +7,473 @@
 
     <title>Женщины Победы</title>
 
+
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/welcome-styles.css">
+    <link rel="stylesheet" href="css/catalog-styles.css">
+    <link rel="stylesheet" href="css/story-styles.css">
+    <link rel="stylesheet" href="css/completed-styles.css">
+    <link rel="stylesheet" href="css/contribute-styles.css">
+
     <script src="js/heroines.js" defer></script>
+    <script src="js/config.js" defer></script>
     <script src="js/app.js" defer></script>
+    <script src="js/contribute.js" defer></script>
+
 </head>
 
 <body>
     <main class="app">
 
-        <!-- Приветственный экран -->
-        <section id="welcome" class="screen">
-            <p class="subtitle">Исторический проект</p>
-
-            <div class="symbol">✦</div>
-
-            <h1>Женщины <span>Победы</span></h1>
-
-            <p class="description">
-                Их подвиги стали частью истории.
-                Откройте для себя судьбы женщин,
-                которые приближали Победу.
-            </p>
-
-            <button id="openStory" class="main-button">
-                Открыть историю
-            </button>
-
-            <button id="browseButton" class="browse-button" type="button">
-                Найти героиню
-            </button>
-
-            <p class="footer-text">
-                Каждая история заслуживает памяти.
-            </p>
-        </section>
-
-        <!-- Экран биографии -->
-        <section id="story" class="screen" hidden>
-            <button id="backButton" class="back-button">
-                ← На главную
-            </button>
-
-            <p class="subtitle">История героини</p>
-
-            <article class="hero-card">
-                <div class="card-topline">
-                    <span>АРХИВ ПАМЯТИ</span>
-                    <span aria-hidden="true">✦</span>
+        <!-- Новый главный экран -->
+        <!-- Главный экран: Неоновая память Победы -->
+        <section id="welcome" class="screen victory-home">
+            <div class="victory-cover">
+                <div class="victory-cover-heading">
+                    <span>ЦИФРОВОЙ АРХИВ</span>
+                    <strong>1941–1945</strong>
                 </div>
 
-                <div class="photo-placeholder">
-                    <img id="heroPhoto" alt="" hidden>
+                <!-- Художественный образ, не историческая фотография -->
+                <img class="victory-cover-woman" src="images/victory_hero_art.png" alt="" aria-hidden="true">
+                <img class="victory-cover-planes" src="images/victory_planes_art.png" alt="" aria-hidden="true">
+                <span class="victory-cover-star" aria-hidden="true">☆</span>
 
-                    <span id="photoFallback">
-                        Фотография пока не добавлена
-                    </span>
+                <div class="victory-cover-bottom">
+                    <h1>ЖЕНЩИНЫ <span>ПОБЕДЫ</span></h1>
+                    <p class="victory-slogan">Их мужество — наша память</p>
                 </div>
+            </div>
 
+            <div class="victory-home-content">
+                <p class="victory-home-intro">
+                    Истории женщин, чьи смелость, стойкость и самоотверженность
+                    приближали Великую Победу.
+                </p>
 
-                <h2 id="heroName"></h2>
-                <div class="hero-dates">
-                    <div>
-                        <span>Дата рождения</span>
-                        <strong id="heroBirth"></strong>
-                    </div>
-
-                    <div>
-                        <span>Дата смерти</span>
-                        <strong id="heroDeath"></strong>
-                    </div>
-                </div>
-                <p id="heroRole"></p>
-                <div class="birthplace">
-                    <span>Место рождения</span>
-                    <p id="heroBirthPlace"></p>
-                </div>
-
-                <p id="heroSummary"></p>
-                <section class="feat-section">
-                    <h3>Подвиг</h3>
-                    <p id="heroFeat"></p>
-                </section>
-                <section class="awards-section">
-                    <h3>Основные награды</h3>
-                    <ul id="heroAwards"></ul>
-                </section>
-
-                <p id="heroDetails" hidden></p>
-                <section id="heroFactBox" class="fact-section" hidden>
-                    <h3>Интересный факт</h3>
-                    <p id="heroFact"></p>
-                </section>
-                <button id="moreButton" class="secondary-button">
-                    Узнать больше
+                <button id="openStory" class="main-button" type="button">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" aria-hidden="true">
+                        <path d="M12 7v14" />
+                        <path d="M3 18V4.5C6 3.5 9 4 12 6
+             c3-2 6-2.5 9-1.5V18
+             c-3-1-6-.5-9 1.5C9 17.5 6 17 3 18Z" />
+                    </svg>
+                    <span>Открыть историю →</span>
                 </button>
 
-                <p>
-                    <a id="sourceLink" href="#" target="_blank" rel="noopener noreferrer">
-                        Исторический источник
-                    </a>
-                </p>
+                <button id="browseButton" class="browse-button" type="button">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" aria-hidden="true">
+                        <rect x="3" y="3" width="7" height="7" rx="1" />
+                        <rect x="14" y="3" width="7" height="7" rx="1" />
+                        <rect x="3" y="14" width="7" height="7" rx="1" />
+                        <rect x="14" y="14" width="7" height="7" rx="1" />
+                    </svg>
+                    <span>Каталог героинь</span>
+                </button>
 
-                <p class="facts-source">
-                    <a id="factsSourceLink" href="#" target="_blank" rel="noopener noreferrer">
-                        Источник дат и наград
+                <button id="suggestStoryButton" class="victory-suggest-button" type="button">
+                    <span aria-hidden="true">✦</span>
+                    Предложить историю героини
+                </button>
+
+                <div class="victory-info-grid" aria-label="О проекте">
+                    <a class="victory-info victory-info-archive" href="https://pamyat-naroda.ru/ru/" target="_blank"
+                        rel="noopener noreferrer" aria-label="Открыть архив Память народа в новой вкладке">
+                        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5"
+                            aria-hidden="true">
+                            <ellipse cx="24" cy="10" rx="17" ry="6" />
+                            <path
+                                d="M7 10v27c0 3.3 7.6 6 17 6s17-2.7 17-6V10M7 23c0 3.3 7.6 6 17 6s17-2.7 17-6M7 33c0 3.3 7.6 6 17 6s17-2.7 17-6" />
+                        </svg>
+                        <strong>Цифровой архив</strong>
                     </a>
-                </p>
+                    <a class="victory-info victory-info-years" href="https://pobeda.elar.ru/" target="_blank"
+                        rel="noopener noreferrer" aria-label="Открыть Календарь Победы в новой вкладке">
+                        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5"
+                            aria-hidden="true">
+                            <rect x="5" y="9" width="38" height="38" rx="5" />
+                            <path d="M5 19h38M14 4v10M34 4v10" />
+                            <path d="m24 23 3 6 7 .8-5 4.6 1.4 6.6-6.4-3.4-6.4 3.4 1.4-6.6-5-4.6 7-.8z" <path
+                                d="M24 22.5l2.9 6 6.7 1-4.8 4.7 1.1 6.6-5.9-3.2-5.9 3.2 1.1-6.6-4.8-4.7 6.7-1z" />
+                        </svg>
+                        <strong>1941–1945</strong>
+                        <span>Годы военных подвигов</span>
+                    </a>
+            </div>
+            </div>
+
+            <img class="victory-home-footer" src="images/victory_footer_art.png" alt="" aria-hidden="true">
+        </section>
+
+
+        <!-- Экран биографии -->
+
+        <!-- Экран биографии героини -->
+        <section id="story" class="screen" hidden>
+
+            <article class="hero-card">
+
+                <!-- Красная верхняя часть -->
+                <header class="story-cover">
+
+                    <div class="story-nav">
+                        <button id="backButton" class="back-button" type="button">
+                            ← На главную
+                        </button>
+
+                        <span class="story-archive-label">
+                            АРХИВ ПАМЯТИ
+                        </span>
+                    </div>
+
+                    <div class="photo-placeholder">
+                        <img id="heroPhoto" alt="" hidden>
+                        <span id="photoFallback">
+                            Фотография пока не добавлена
+                        </span>
+                    </div>
+
+                    <div class="story-heading">
+                        <p class="story-eyebrow">ЖЕНЩИНЫ ПОБЕДЫ · 1941–1945</p>
+                        <h2 id="heroName"></h2>
+                        <p id="heroRole"></p>
+                    </div>
+
+                </header>
+
+                <!-- Светлая часть биографии -->
+                <div class="story-content">
+
+                    <div class="hero-dates">
+                        <div>
+                            <span>Дата рождения</span>
+                            <strong id="heroBirth"></strong>
+                        </div>
+
+                        <div>
+                            <span>Дата смерти</span>
+                            <strong id="heroDeath"></strong>
+                        </div>
+                    </div>
+
+                    <div class="birthplace">
+                        <span>Место рождения</span>
+                        <p id="heroBirthPlace"></p>
+                    </div>
+
+                    <section class="story-introduction">
+                        <h3>Её история</h3>
+                        <p id="heroSummary"></p>
+                    </section>
+
+                    <section class="feat-section">
+                        <h3>Её подвиг</h3>
+                        <p id="heroFeat"></p>
+                    </section>
+
+                    <section class="awards-section">
+                        <h3>Основные награды</h3>
+                        <ul id="heroAwards"></ul>
+                    </section>
+
+                    <!-- Дополнительная информация -->
+                    <p id="heroDetails" hidden></p>
+
+                    <section id="heroFactBox" class="fact-section" hidden>
+                        <h3>Интересный факт</h3>
+                        <p id="heroFact"></p>
+                    </section>
+
+                    <button id="moreButton" class="secondary-button" type="button">
+                        Узнать больше
+                    </button>
+
+                    <div class="story-sources">
+                        <a id="sourceLink" href="#" target="_blank" rel="noopener noreferrer">
+                            Исторический источник ↗
+                        </a>
+
+                        <a id="factsSourceLink" href="#" target="_blank" rel="noopener noreferrer">
+                            Источник дат и наград ↗
+                        </a>
+                    </div>
+
+                </div>
 
             </article>
 
-            <button id="nextButton" class="main-button">
+            <button id="nextButton" class="main-button" type="button">
                 Другая героиня
             </button>
+
         </section>
 
 
+        <!-- Каталог героинь -->
         <section id="catalog" class="screen" hidden>
 
-            <button id="catalogBackButton" class="back-button" type="button">
-                ← На главную
-            </button>
+            <header class="catalog-hero-header">
 
-            <p class="subtitle">Цифровой архив</p>
-            <h2 class="catalog-title">Каталог героинь</h2>
+                <button id="catalogBackButton" class="back-button" type="button">
+                    ← На главную
+                </button>
 
-            <p class="catalog-description">
-                Найдите героиню по имени, специальности
-                или выберите интересующую категорию.
-            </p>
+                <p class="catalog-eyebrow">
+                    ЦИФРОВОЙ АРХИВ · 1941–1945
+                </p>
 
-            <div class="catalog-controls">
-                <label for="searchInput">Поиск</label>
-                <input id="searchInput" type="search" placeholder="Например, Лидия Литвяк" autocomplete="off">
+                <h2 class="catalog-title">
+                    Каталог героинь
+                </h2>
 
-                <label for="categoryFilter">Категория</label>
-                <select id="categoryFilter">
-                    <option value="all">Все категории</option>
-                    <option value="Медицина">Медицина</option>
-                    <option value="Разведка и партизаны">Разведка и партизаны</option>
-                    <option value="Стрелковые войска">Стрелковые войска</option>
-                    <option value="Танковые войска">Танковые войска</option>
-                    <option value="Авиация">Авиация</option>
-                </select>
+            </header>
+
+            <div class="catalog-body">
+
+                <p class="catalog-description">
+                    Найдите женщину-героиню по имени,
+                    специальности или месту рождения.
+                </p>
+
+                <div class="catalog-controls">
+
+                    <label for="searchInput">Поиск героини</label>
+
+                    <input id="searchInput" type="search" placeholder="Введите имя или специальность..."
+                        autocomplete="off">
+
+                    <div class="catalog-pills">
+                        <button type="button" class="catalog-pill" data-category="all" aria-pressed="true">Все</button>
+
+                        <button type="button" class="catalog-pill" data-category="Авиация"
+                            aria-pressed="false">Лётчицы</button>
+
+                        <button type="button" class="catalog-pill" data-category="Медицина"
+                            aria-pressed="false">Медики</button>
+
+                        <button type="button" class="catalog-pill" data-category="Разведка и партизаны"
+                            aria-pressed="false">Разведка</button>
+                    </div>
+
+                    <label for="categoryFilter">
+                        Все направления
+                    </label>
+
+                    <select id="categoryFilter">
+                        <option value="all">Все категории</option>
+                        <option value="Медицина">Медицина</option>
+                        <option value="Разведка и партизаны">
+                            Разведка и партизаны
+                        </option>
+                        <option value="Стрелковые войска">
+                            Стрелковые войска
+                        </option>
+                        <option value="Танковые войска">
+                            Танковые войска
+                        </option>
+                        <option value="Авиация">Авиация</option>
+                        <option value="Другое">Другое</option>
+                    </select>
+
+                </div>
+
+                <p id="catalogCount" class="catalog-count" aria-live="polite"></p>
+
+                <div id="catalogList" class="catalog-list"></div>
+
+                <button id="catalogSuggestButton" class="catalog-suggest-button" type="button">
+                    ✦ Предложить историю героини
+                </button>
+
             </div>
 
-            <p id="catalogCount" class="catalog-count" aria-live="polite"></p>
+        </section>
 
-            <div id="catalogList" class="catalog-list"></div>
 
+
+        <!-- Заявка на добавление героини — не публикуется автоматически -->
+        <section id="contribute" class="screen" hidden>
+            <header class="contribute-header">
+                <button id="contributeBackButton" class="back-button" type="button">← Назад</button>
+                <p class="contribute-eyebrow">ЦИФРОВОЙ АРХИВ · ПАМЯТЬ О ПОБЕДЕ</p>
+                <div class="contribute-symbol" aria-hidden="true">✦</div>
+                <h2>Предложить историю героини</h2>
+                <p>Расскажите о женщине, чей вклад в Победу заслуживает памяти.</p>
+            </header>
+
+            <div class="contribute-body">
+                <div class="contribute-moderation">
+                    <span aria-hidden="true">✧</span>
+                    <p><strong>Каждая история проходит проверку.</strong>
+                        Она появится в архиве только после подтверждения сведений и одобрения модератором.</p>
+                </div>
+
+                <form id="contributeForm" novalidate>
+                    <fieldset>
+                        <legend>О героине</legend>
+                        <label for="submissionFullName">Фамилия, имя и отчество <span
+                                aria-hidden="true">*</span></label>
+                        <input id="submissionFullName" name="full_name" type="text" minlength="5" maxlength="150"
+                            autocomplete="off" placeholder="Например, Мария Ивановна Иванова" required>
+
+                        <div class="contribute-year-row">
+                            <div>
+                                <label for="submissionBirthYear">Год рождения</label>
+                                <input id="submissionBirthYear" name="birth_year" type="number" min="1800" max="2026"
+                                    inputmode="numeric" placeholder="1920">
+                            </div>
+                            <div>
+                                <label for="submissionDeathYear">Год смерти</label>
+                                <input id="submissionDeathYear" name="death_year" type="number" min="1800" max="2026"
+                                    inputmode="numeric" placeholder="Если известен">
+                            </div>
+                        </div>
+
+                        <label for="submissionRole">Роль во время войны <span aria-hidden="true">*</span></label>
+                        <input id="submissionRole" name="war_role" type="text" minlength="3" maxlength="120"
+                            list="contributeRoles" placeholder="Например, санинструктор" required>
+                        <datalist id="contributeRoles">
+                            <option value="Санинструктор"></option>
+                            <option value="Лётчица"></option>
+                            <option value="Разведчица"></option>
+                            <option value="Партизанка"></option>
+                            <option value="Связистка"></option>
+                            <option value="Снайпер"></option>
+                            <option value="Танкистка"></option>
+                            <option value="Труженица тыла"></option>
+                        </datalist>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>История и доказательства</legend>
+                        <label for="submissionStory">История жизни и подвига <span aria-hidden="true">*</span></label>
+                        <textarea id="submissionStory" name="story" rows="6" minlength="40" maxlength="5000"
+                            placeholder="Расскажите, где служила или работала героиня, что совершила, что сохранилось в семейной памяти..."
+                            required></textarea>
+                        <p class="contribute-hint">От 40 до 5000 символов. Пожалуйста, не указывайте персональные данные
+                            живущих родственников.</p>
+
+                        <label for="submissionSources">Источники и подтверждения <span
+                                aria-hidden="true">*</span></label>
+                        <textarea id="submissionSources" name="source_details" rows="3" minlength="5" maxlength="2000"
+                            placeholder="Архивные документы, письма, семейный альбом, ссылки на архивы..."
+                            required></textarea>
+
+                        <label for="submissionPhoto">Ссылка на историческую фотографию <span
+                                class="contribute-optional">необязательно</span></label>
+                        <input id="submissionPhoto" name="photo_url" type="url" maxlength="500" inputmode="url"
+                            placeholder="https://...">
+                        <p class="contribute-hint">Ссылка должна начинаться с https://. Загрузку файлов добавим на
+                            следующем этапе.</p>
+                    </fieldset>
+
+                    <fieldset>
+                        <legend>Связь с отправителем</legend>
+                        <label for="submissionEmail">Электронная почта <span
+                                class="contribute-optional">необязательно</span></label>
+                        <input id="submissionEmail" name="contact_email" type="email" maxlength="250"
+                            autocomplete="email" placeholder="Для уточнения сведений, если понадобится">
+                        <p class="contribute-hint">Почта хранится только в закрытой таблице заявок и не отображается в
+                            архиве.</p>
+                    </fieldset>
+
+                    <div class="contribute-captcha-wrap">
+                        <div id="contributeTurnstile" aria-label="Проверка безопасности"></div>
+                        <p id="contributeCaptchaHelp" class="contribute-hint" aria-live="polite">Проверка безопасности
+                            загрузится здесь.</p>
+                    </div>
+                    <p class="contribute-privacy">Нажимая «Отправить на проверку», вы подтверждаете,
+                        что вправе предоставить эти материалы для рассмотрения редакцией архива.
+                        Не присылайте частные сведения живущих людей без их согласия.</p>
+
+                    <button id="contributeSubmit" class="contribute-submit" type="submit">Отправить на проверку
+                        →</button>
+                    <p id="contributeStatus" class="contribute-status" role="status" aria-live="polite"></p>
+                </form>
+
+                <div id="contributeSuccess" class="contribute-success" hidden>
+                    <span class="contribute-success-icon" aria-hidden="true">✦</span>
+                    <h3>Спасибо за вашу историю!</h3>
+                    <p>Заявка отправлена на проверку. После подтверждения сведений она может быть опубликована в архиве.
+                    </p>
+                    <button id="contributeHomeButton" class="contribute-secondary" type="button">На главную</button>
+                </div>
+                <p class="contribute-footer">ПОМНИМ · ЧТИМ · СОХРАНЯЕМ</p>
+            </div>
         </section>
 
         <section id="completed" class="screen" hidden>
-            <div class="symbol">✦</div>
 
-            <h2>Все истории просмотрены</h2>
+            <div class="completed-card">
 
-            <p class="description">
-                Вы познакомились со всеми героинями
-                нашей небольшой коллекции.
-                Хотите открыть их истории снова?
-            </p>
+                <!-- Торжественная верхняя часть -->
+                <header class="completed-header">
 
-            <button id="restartButton" class="main-button">
-                Начать заново
-            </button>
+                    <p class="completed-eyebrow">
+                        ЖЕНЩИНЫ ПОБЕДЫ · 1941–1945
+                    </p>
+
+                    <div class="completed-emblem">
+                        <span>★</span>
+                    </div>
+
+                    <p class="completed-subtitle">
+                        ЦИФРОВОЙ АРХИВ ПАМЯТИ
+                    </p>
+
+                    <h2>
+                        Их подвиг живёт<br>
+                        в нашей памяти
+                    </h2>
+
+                    <p class="completed-intro">
+                        Вы познакомились со всеми героинями
+                        нашего архива.
+                    </p>
+
+                </header>
+
+                <!-- Светлая часть страницы -->
+                <div class="completed-content">
+
+                    <div class="completed-counter">
+                        <span id="completedHeroCount">20</span>
+                        <p>историй мужества, стойкости и любви к Родине</p>
+                    </div>
+
+                    <div class="completed-divider">
+                        <span>✦</span>
+                    </div>
+
+                    <blockquote class="completed-quote">
+                        «Память о подвиге жива,<br>
+                        пока мы о нём говорим».
+                    </blockquote>
+
+                    <div class="completed-actions">
+
+                        <button id="restartButton" class="main-button" type="button">
+                            Начать просмотр заново
+                        </button>
+
+                        <button id="completedCatalogButton" class="completed-secondary-button" type="button">
+                            Вернуться в каталог
+                        </button>
+
+                    </div>
+
+                    <p class="completed-footer">
+                        ПОМНИМ · ЧТИМ · СОХРАНЯЕМ
+                    </p>
+
+                </div>
+
+            </div>
+
         </section>
+
 
     </main>
 </body>

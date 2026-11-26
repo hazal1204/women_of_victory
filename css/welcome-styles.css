@@ -1,0 +1,321 @@
+/* НОВЫЙ ГЛАВНЫЙ ЭКРАН: стили не затрагивают каталог и биографии */
+#welcome.victory-home {
+  width: 100%;
+  max-width: 440px;
+  overflow: hidden;
+  border-radius: 24px;
+  background: #ffefdf;
+  color: #12273d;
+  text-align: center;
+  box-shadow: 0 22px 60px rgba(26, 13, 14, .22);
+}
+
+.victory-cover {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  min-height: 485px;
+  padding: 25px 19px 30px;
+  overflow: hidden;
+  background: radial-gradient(circle at 76% 26%, #db423a 0, #a30e22 42%, #3d1020 100%);
+}
+
+.victory-cover::before {
+.victory-cover::before {
+  display: none;
+}
+}
+
+.victory-cover::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: -5%;
+  width: 110%;
+  height: 7px;
+  background: linear-gradient(90deg, #ffbc35, #fa8931, #ffcf57);
+  transform: rotate(-2deg);
+  box-shadow: 0 0 12px rgba(255, 168, 39, .5);
+}
+
+.victory-cover-heading {
+  position: absolute;
+  top: 26px;
+  left: 22px;
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 5px;
+  color: #ffe2a7;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+  text-shadow: 0 1px 5px rgba(20, 0, 0, .4);
+}
+
+.victory-cover-heading strong {
+  color: #fff3dc;
+  font-size: 15px;
+}
+
+.victory-cover-woman {
+  position: absolute;
+  top: 0;
+  right: -7%;
+  width: 75%;
+  height: 340px;
+  z-index: 1;
+  object-fit: cover;
+  object-position: center 22%;
+-webkit-mask-image: linear-gradient(
+  to right,
+  transparent 0%,
+  black 16%,
+  black 100%
+);
+mask-image: linear-gradient(
+  to right,
+  transparent 0%,
+  black 16%,
+  black 100%
+);
+}
+
+.victory-cover-planes {
+  position: absolute;
+  top: 170px;
+  left: -4%;
+  width: 58%;
+  z-index: 0;
+  opacity: .8;
+  -webkit-mask-image: radial-gradient(ellipse, #000 38%, transparent 77%);
+  mask-image: radial-gradient(ellipse, #000 38%, transparent 77%);
+}
+
+.victory-cover-star {
+  position: absolute;
+  right: 3%;
+  bottom: 82px;
+  z-index: 2;
+  color: #ffb83e;
+  font-size: 102px;
+  line-height: 1;
+  text-shadow: 0 0 8px #ff4c3c, 0 0 20px #ff8a1b;
+  pointer-events: none;
+}
+
+.victory-cover-bottom {
+  position: relative;
+  z-index: 3;
+}
+
+#welcome.victory-home h1 {
+  margin: 0;
+  font-family: Impact, "Arial Black", Arial, sans-serif;
+  font-weight: 900;
+  font-size: clamp(37px, 10.5vw, 56px);
+  font-style: italic;
+  line-height: .99;
+  letter-spacing: -1.2px;
+  color: #fff6e0;
+  text-shadow: 3px 3px 0 #520d19, 5px 6px 0 rgba(0, 0, 0, .5);
+  transform: skew(-3deg);
+}
+
+#welcome.victory-home h1 span {
+  display: block;
+  color: #ffe3a0;
+  text-shadow: 3px 3px 0 #781326, 5px 6px 0 rgba(0, 0, 0, .5);
+}
+
+.victory-slogan {
+  display: inline-block;
+  position: relative;
+  margin: 20px auto 0;
+  padding: 9px 13px;
+  background: #fff0d6;
+  color: #951e2d;
+  font-size: 15px;
+  font-weight: 800;
+  transform: rotate(-3deg);
+  box-shadow: 4px 5px 0 rgba(43, 12, 19, .3);
+}
+
+.victory-home-content {
+  padding: 24px 22px 14px;
+}
+
+.victory-home-intro {
+  margin: 0 0 24px;
+  color: #142a40;
+  font-size: 15px;
+  line-height: 1.65;
+}
+
+#welcome.victory-home .main-button {
+  display: block;
+  width: 100%;
+  padding: 17px 13px;
+  border: 1px solid #8a0917;
+  border-radius: 14px;
+  background: linear-gradient(180deg, #cf142d, #a9001e);
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  box-shadow: 0 3px 0 #6a0713, 0 0 14px rgba(235, 48, 67, .25);
+}
+
+#welcome.victory-home .browse-button {
+  display: block;
+  width: 100%;
+  margin-top: 14px;
+  padding: 16px 13px;
+  border: 2px solid #142f49;
+  border-radius: 14px;
+  background: rgba(255, 248, 239, .5);
+  color: #492514;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+#welcome.victory-home .main-button:hover {
+  filter: brightness(1.08);
+}
+
+#welcome.victory-home .browse-button:hover {
+  background: #fff8ee;
+  box-shadow: 0 0 12px rgba(235, 172, 36, 0.2);
+}
+
+.victory-info-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 13px;
+  margin-top: 25px;
+}
+
+.victory-info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 144px;
+  padding: 15px 8px;
+  gap: 6px;
+  border-radius: 18px;
+  color: #fff9ef;
+}
+
+.victory-info svg {
+  display: block;
+  width: 42px;
+  height: 42px;
+  margin-bottom: 2px;
+}
+
+.victory-info strong {
+  font-size: clamp(17px, 5vw, 22px);
+  line-height: 1.16;
+}
+
+.victory-info span {
+  font-size: 12px;
+  line-height: 1.25;
+}
+
+.victory-info-archive {
+  background: linear-gradient(140deg, #2b6078, #10283e 70%);
+  border: 2px solid #71dfff;
+  box-shadow: inset 0 0 15px rgba(94, 205, 255, .24), 0 0 14px rgba(70, 196, 255, .47);
+}
+
+.victory-info-years {
+  background: linear-gradient(140deg, #a61c24, #580917 80%);
+  border: 2px solid #f5aa5a;
+  box-shadow: inset 0 0 15px rgba(255, 151, 92, .2), 0 0 14px rgba(255, 129, 60, .42);
+}
+
+.victory-home-footer {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-top: 0;
+}
+
+@media (max-width: 380px) {
+  .victory-cover {
+    min-height: 430px;
+    padding: 20px 15px 26px;
+  }
+
+  .victory-cover-woman {
+    width: 77%;
+    height: 315px;
+  }
+
+  .victory-cover-planes {
+    top: 156px;
+  }
+
+  .victory-cover-star {
+    font-size: 75px;
+    bottom: 77px;
+  }
+
+  .victory-cover-heading {
+    top: 20px;
+    left: 16px;
+  }
+
+  #welcome.victory-home h1 {
+    font-size: 37px;
+  }
+
+  .victory-home-content {
+    padding: 22px 15px 12px;
+  }
+
+  .victory-info {
+    min-height: 127px;
+  }
+
+  .victory-info strong {
+    font-size: 17px;
+  }
+
+  .victory-info span {
+    font-size: 11px;
+  }
+}
+
+/* Аккуратные иконки основных кнопок */
+#welcome #openStory,
+#welcome #browseButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+#welcome #openStory svg,
+#welcome #browseButton svg {
+  width: 23px;
+  height: 23px;
+  flex-shrink: 0;
+}
+
+/* Кликабельные карточки главной страницы */
+
+.victory-info-grid a.victory-info {
+    color: #ffffff;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.victory-info-grid a.victory-info:focus-visible {
+    outline: 3px solid #e9b65b;
+    outline-offset: 4px;
+}
