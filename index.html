@@ -9,7 +9,7 @@
 
 
     <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/welcome-styles.css">
+    <link rel="stylesheet" href="css/welcome-styles.css?v=archive-photo-1">
     <link rel="stylesheet" href="css/catalog-styles.css">
     <link rel="stylesheet" href="css/story-styles.css">
     <link rel="stylesheet" href="css/completed-styles.css">
@@ -34,9 +34,11 @@
                     <strong>1941–1945</strong>
                 </div>
 
-                <!-- Художественный образ, не историческая фотография -->
-                <img class="victory-cover-woman" src="images/victory_hero_art.png" alt="" aria-hidden="true">
-                <img class="victory-cover-planes" src="images/victory_planes_art.png" alt="" aria-hidden="true">
+                <!-- Документальная фотография: С. Фридлянд, Воронеж, июль 1942 -->
+                <img class="victory-cover-photo" src="images/victory_frontline.jpg"
+                    alt="Военфельдшер оказывает помощь раненому бойцу на улице Воронежа, июль 1942 года"
+                    width="800" height="516"
+                    onerror="if (!this.dataset.fallback) { this.dataset.fallback='1'; this.src='https://waralbum.ru/photocache/23/71/14/237114-files/237114-main.jpg'; } else if (this.dataset.fallback==='1') { this.dataset.fallback='2'; this.src='https://waralbum.ru/wp-content/uploads/2015/01/Medik_raneniy_Voronezg_SFridlyand.jpg'; } else { this.style.display='none'; }">
                 <span class="victory-cover-star" aria-hidden="true">☆</span>
 
                 <div class="victory-cover-bottom">
@@ -46,6 +48,7 @@
             </div>
 
             <div class="victory-home-content">
+                <p class="victory-photo-credit">Воронеж, июль 1942 г. · Фото С. Фридлянда · <a href="https://waralbum.ru/237114/" target="_blank" rel="noopener noreferrer">Источник ↗</a></p>
                 <p class="victory-home-intro">
                     Истории женщин, чьи смелость, стойкость и самоотверженность
                     приближали Великую Победу.

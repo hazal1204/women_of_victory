@@ -22,11 +22,7 @@
   background: radial-gradient(circle at 76% 26%, #db423a 0, #a30e22 42%, #3d1020 100%);
 }
 
-.victory-cover::before {
-.victory-cover::before {
-  display: none;
-}
-}
+
 
 .victory-cover::after {
   content: "";
@@ -318,4 +314,62 @@ mask-image: linear-gradient(
 .victory-info-grid a.victory-info:focus-visible {
     outline: 3px solid #e9b65b;
     outline-offset: 4px;
+}
+
+/* Архивная обложка: исходный снимок без ретуши, тонирование только средствами CSS. */
+.victory-cover {
+  background: linear-gradient(155deg, #831a2a 0%, #671323 50%, #390d17 100%);
+}
+.victory-cover-photo {
+  position: absolute;
+  top: 65px;
+  left: 0;
+  width: 100%;
+  height: 300px;
+  z-index: 1;
+  object-fit: cover;
+  object-position: 58% center;
+  filter: grayscale(1) sepia(.32) contrast(1.04);
+}
+.victory-cover::before {
+  content: "";
+  position: absolute;
+  z-index: 2;
+  top: 65px;
+  left: 0;
+  width: 100%;
+  height: 301px;
+  pointer-events: none;
+  background: linear-gradient(to bottom, #761727 0%, rgba(118,23,39,.14) 13%, transparent 35%, transparent 56%, rgba(89,15,28,.50) 78%, #59101e 100%);
+}
+.victory-cover::after {
+  z-index: 4;
+}
+.victory-cover-star {
+  top: 22px;
+  right: 23px;
+  bottom: auto;
+  z-index: 3;
+  color: #e6ba72;
+  font-size: 32px;
+  text-shadow: none;
+}
+.victory-cover-bottom {
+  z-index: 3;
+}
+.victory-photo-credit {
+  margin: -7px 0 15px;
+  color: #735a50;
+  font-size: 10px;
+  line-height: 1.5;
+}
+.victory-photo-credit a {
+  color: #8d2436;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+@media (max-width: 380px) {
+  .victory-cover-photo { top: 59px; height: 264px; }
+  .victory-cover::before { top: 59px; height: 265px; }
+  .victory-cover-star { top: 17px; right: 17px; font-size: 29px; }
 }
